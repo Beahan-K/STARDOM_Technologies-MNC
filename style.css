@@ -1,0 +1,95 @@
+/* Import a clean, modern font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+/* --- General Body & Typography --- */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fdfdff; /* A very light, almost white background */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+}
+
+.display-4 {
+    color: #2c3e50; /* A darker, more professional blue-gray for main headings */
+}
+
+/* --- Navigation Bar & Logo --- */
+.navbar {
+    background-color: #ffffff !important; /* Override bg-light for pure white */
+    transition: background-color 0.3s ease;
+}
+
+.navbar-brand {
+    color: #2c3e50 !important;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+}
+
+/* The Shining Gold Star Logo */
+.navbar-brand::before {
+    content: '★'; /* Unicode star character */
+    color: #FFD700; /* Gold color */
+    font-size: 1.8rem;
+    margin-right: 10px;
+    /* The "shining" effect */
+    text-shadow: 0 0 8px rgba(255, 215, 0, 0.8), 0 0 12px rgba(255, 255, 255, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover::before {
+    transform: rotate(360deg) scale(1.1);
+}
+
+.nav-link {
+    transition: color= 0.2s ease-in-out;
+}
+
+.nav-link.active {
+    font-weight: 700;
+    color: #0d6efd !important; /* Bootstrap primary blue */
+}
+
+/* --- "Apply for Job" Button --- */
+.navbar .btn-primary {
+    transform: translateY(-2px); /* Apply the lift effect by default */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15); /* Apply the stronger shadow by default */
+    transition: all 0.3s ease;
+}
+
+.navbar .btn-primary:hover {
+    /* Optional: Slightly increase the effect on hover */
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* --- Content Card Styling --- */
+.content-card {
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 0.75rem; /* Softer corners */
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    transition: all 0.3s ease;
+}
+
+.content-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: #2c3e50; /* Match the dark heading color */
+}
